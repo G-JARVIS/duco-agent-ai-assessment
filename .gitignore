@@ -22,6 +22,8 @@ dist/
 outputs/
 uploads/
 *.log
+/frontend/test-results/
+/frontend/playwright-report/
 
 # IDE
 .vscode/
