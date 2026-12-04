@@ -1,0 +1,74 @@
+{
+  "patients": [
+    {
+      "patient_id": "SIM-PATIENT-001",
+      "member_id": "SIM-MEMBER-001",
+      "patient_name": "Synthetic Patient",
+      "relationship": "dependent",
+      "dob": "1992-06-14",
+      "plan_enrollments": [
+        {
+          "insurer_id": "insurer1",
+          "plan_id": "plan-a",
+          "member_id": "SIM-MEMBER-001",
+          "relationship": "policyholder",
+          "coverage_start_date": "2020-01-01"
+        },
+        {
+          "insurer_id": "insurer2",
+          "plan_id": "plan-b",
+          "member_id": "SIM-MEMBER-001",
+          "relationship": "dependent",
+          "coverage_start_date": "2018-01-01",
+          "parent_date_of_birth": "1970-03-10"
+        }
+      ]
+    },
+    {
+      "patient_id": "SIM-AARAV",
+      "member_id": "SIM-AARAV-MEMBER",
+      "patient_name": "Aarav Sen",
+      "relationship": "policyholder",
+      "dob": "1994-02-11",
+      "plan_enrollments": [
+        {
+          "insurer_id": "insurer1",
+          "plan_id": "plan-a",
+          "member_id": "SIM-AARAV-MEMBER",
+          "relationship": "dependent",
+          "coverage_start_date": "2021-01-01"
+        },
+        {
+          "insurer_id": "insurer2",
+          "plan_id": "plan-b",
+          "member_id": "SIM-AARAV-MEMBER",
+          "relationship": "policyholder",
+          "coverage_start_date": "2022-01-01"
+        }
+      ]
+    },
+    {
+      "patient_id": "SIM-PRIYA",
+      "member_id": "SIM-PRIYA-MEMBER",
+      "patient_name": "Priya Sen",
+      "relationship": "policyholder",
+      "dob": "1990-08-03",
+      "plan_enrollments": [
+        {
+          "insurer_id": "insurer1",
+          "plan_id": "plan-a",
+          "member_id": "SIM-PRIYA-MEMBER",
+          "relationship": "policyholder",
+          "coverage_start_date": "2020-06-01"
+        },
+        {
+          "insurer_id": "insurer2",
+          "plan_id": "plan-b",
+          "member_id": "SIM-PRIYA-MEMBER",
+          "relationship": "dependent",
+          "coverage_start_date": "2019-01-01"
+        }
+      ]
+    }
+  ]
+}

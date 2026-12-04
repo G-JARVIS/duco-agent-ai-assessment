@@ -1,0 +1,52 @@
+{
+  "insurers": [
+    {
+      "insurer_id": "insurer1",
+      "insurer_name": "Simulated Assessment Insurer 1",
+      "plan_id": "plan-a",
+      "plan_name": "Simulated Assessment Plan A",
+      "data_classification": "simulated_assessment",
+      "eligibility": {
+        "active": true,
+        "member_id_prefixes": ["SIM-"]
+      },
+      "benefits": {
+        "covered_service_codes": ["CONSULTATION", "LAB", "IMAGING", "SURGERY", "PHYSIOTHERAPY"],
+        "deductible_remaining": "500.00",
+        "coinsurance_rate": "0.20",
+        "out_of_pocket_remaining": "3000.00",
+        "allowed_amount_multiplier": "1.00",
+        "currency": "INR",
+        "secondary_payment_rate": "1.00",
+        "secondary_max_payable": null
+      },
+      "pre_authorization": {
+        "required_service_codes": ["IMAGING", "SURGERY"]
+      }
+    },
+    {
+      "insurer_id": "insurer2",
+      "insurer_name": "Simulated Assessment Insurer 2",
+      "plan_id": "plan-b",
+      "plan_name": "Simulated Assessment Plan B",
+      "data_classification": "simulated_assessment",
+      "eligibility": {
+        "active": true,
+        "member_id_prefixes": ["SIM-"]
+      },
+      "benefits": {
+        "covered_service_codes": ["CONSULTATION", "LAB", "IMAGING", "SURGERY", "PHYSIOTHERAPY"],
+        "deductible_remaining": "250.00",
+        "coinsurance_rate": "0.10",
+        "out_of_pocket_remaining": "2000.00",
+        "allowed_amount_multiplier": "0.95",
+        "currency": "INR",
+        "secondary_payment_rate": "0.80",
+        "secondary_max_payable": "2500.00"
+      },
+      "pre_authorization": {
+        "required_service_codes": ["IMAGING", "SURGERY"]
+      }
+    }
+  ]
+}
