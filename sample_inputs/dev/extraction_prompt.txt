@@ -1,0 +1,2 @@
+Synthetic assessment query (not a company-provided document):
+Please review these sample documents for Priya Sen and Aarav Sen. Extract the physiotherapy invoice services and total, summarize only the MRI findings stated in the report, and list the explicitly quoted CPT codes and amounts from the surgical estimate. Do not infer missing dates, diagnoses, findings, or codes.
