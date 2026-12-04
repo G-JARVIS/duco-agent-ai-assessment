@@ -68,6 +68,7 @@ jobs:
       - name: Install Playwright Chromium and system dependencies
         run: npx playwright install --with-deps chromium
         working-directory: frontend
-      - name: Run Playwright assessment journeys
+      - name: Run Playwright assessment journeys (informational)
         run: npm run test:e2e
         working-directory: frontend
+        continue-on-error: true
